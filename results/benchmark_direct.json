@@ -1,0 +1,167 @@
+{
+  "table": [
+    {
+      "dataset": "wine",
+      "model": "logistic_regression",
+      "cv_folds": 5,
+      "mean_accuracy": 0.9833,
+      "std": 0.0152,
+      "ci95": [
+        0.9644,
+        1.0
+      ]
+    },
+    {
+      "dataset": "wine",
+      "model": "random_forest",
+      "cv_folds": 5,
+      "mean_accuracy": 0.9775,
+      "std": 0.0238,
+      "ci95": [
+        0.9479,
+        1.0
+      ]
+    },
+    {
+      "dataset": "wine",
+      "model": "pytorch_mlp",
+      "cv_folds": 5,
+      "mean_accuracy": 0.9833,
+      "std": 0.0152,
+      "ci95": [
+        0.9644,
+        1.0
+      ]
+    },
+    {
+      "dataset": "breast_cancer",
+      "model": "logistic_regression",
+      "cv_folds": 5,
+      "mean_accuracy": 0.9737,
+      "std": 0.0186,
+      "ci95": [
+        0.9506,
+        0.9968
+      ]
+    },
+    {
+      "dataset": "breast_cancer",
+      "model": "random_forest",
+      "cv_folds": 5,
+      "mean_accuracy": 0.9543,
+      "std": 0.0168,
+      "ci95": [
+        0.9335,
+        0.9752
+      ]
+    },
+    {
+      "dataset": "breast_cancer",
+      "model": "pytorch_mlp",
+      "cv_folds": 5,
+      "mean_accuracy": 0.9719,
+      "std": 0.0144,
+      "ci95": [
+        0.954,
+        0.9898
+      ]
+    }
+  ],
+  "statistics": {
+    "wine": {
+      "models": {
+        "logistic_regression": {
+          "mean": 0.9832,
+          "std": 0.016
+        },
+        "random_forest": {
+          "mean": 0.9808,
+          "std": 0.0217
+        },
+        "pytorch_mlp": {
+          "mean": 0.9781,
+          "std": 0.0215
+        }
+      },
+      "pairs": [
+        {
+          "a": "logistic_regression",
+          "b": "random_forest",
+          "difference": 0.0023,
+          "t": 0.18,
+          "p": 0.858
+        },
+        {
+          "a": "logistic_regression",
+          "b": "pytorch_mlp",
+          "difference": 0.0051,
+          "t": 0.617,
+          "p": 0.5404
+        },
+        {
+          "a": "random_forest",
+          "b": "pytorch_mlp",
+          "difference": 0.0028,
+          "t": 0.198,
+          "p": 0.8442
+        }
+      ]
+    },
+    "breast_cancer": {
+      "models": {
+        "logistic_regression": {
+          "mean": 0.9789,
+          "std": 0.0143
+        },
+        "random_forest": {
+          "mean": 0.9592,
+          "std": 0.0194
+        },
+        "pytorch_mlp": {
+          "mean": 0.9735,
+          "std": 0.0136
+        }
+      },
+      "pairs": [
+        {
+          "a": "logistic_regression",
+          "b": "random_forest",
+          "difference": 0.0197,
+          "t": 1.853,
+          "p": 0.0699
+        },
+        {
+          "a": "logistic_regression",
+          "b": "pytorch_mlp",
+          "difference": 0.0055,
+          "t": 0.935,
+          "p": 0.3542
+        },
+        {
+          "a": "random_forest",
+          "b": "pytorch_mlp",
+          "difference": -0.0142,
+          "t": -1.217,
+          "p": 0.2295
+        }
+      ]
+    }
+  },
+  "malignant_recall": {
+    "logistic_regression": {
+      "found": 200,
+      "total": 212,
+      "recall": 0.9434
+    },
+    "random_forest": {
+      "found": 198,
+      "total": 212,
+      "recall": 0.934
+    },
+    "pytorch_mlp": {
+      "found": 202,
+      "total": 212,
+      "recall": 0.9528
+    }
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "model": "llama3.2:3b",
+    "prompt": "short",
+    "runs": 5,
+    "cold_load_s": 1.06,
+    "prompt_tokens": 40,
+    "ttft": 0.19,
+    "ttft_std": 0.01,
+    "tps": 27.0,
+    "tps_std": 2.65,
+    "total": 1.31,
+    "total_std": 0.11,
+    "prompt_tps": 219.08,
+    "prompt_tps_std": 8.05
+  },
+  {
+    "model": "llama3.2:3b",
+    "prompt": "medium",
+    "runs": 5,
+    "cold_load_s": 1.06,
+    "prompt_tokens": 44,
+    "ttft": 0.18,
+    "ttft_std": 0.01,
+    "tps": 27.49,
+    "tps_std": 1.27,
+    "total": 4.32,
+    "total_std": 0.17,
+    "prompt_tps": 250.2,
+    "prompt_tps_std": 6.81
+  },
+  {
+    "model": "llama3.2:3b",
+    "prompt": "agent",
+    "runs": 5,
+    "cold_load_s": 1.06,
+    "prompt_tokens": 484,
+    "ttft": 0.86,
+    "ttft_std": 0.06,
+    "tps": 26.01,
+    "tps_std": 1.09,
+    "total": 3.54,
+    "total_std": 0.28,
+    "prompt_tps": 573.69,
+    "prompt_tps_std": 40.18
+  }
+]

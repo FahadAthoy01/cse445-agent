@@ -1,0 +1,9 @@
+# Tested with Python 3.10 (Ubuntu 22.04). Also installs on Python 3.12 (Ubuntu 24.04).
+torch==2.13.0
+torchvision==0.28.0
+scikit-learn==1.7.2
+scipy==1.15.2
+numpy==2.2.6
+pandas==2.3.3
+requests==2.34.2
+pydantic==2.13.5

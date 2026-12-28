@@ -1,0 +1,6 @@
+
+llama3.2:3b: cold start (loading the model) = 0.81 s
+prompt    in tok          TTFT s        tokens/s         total s
+short         40     0.18 ± 0.02    27.78 ± 2.23     1.27 ± 0.09
+medium        44     0.18 ± 0.00    28.34 ± 0.44     4.19 ± 0.11
+agent        538     0.95 ± 0.00    28.46 ± 0.56     2.51 ± 0.36

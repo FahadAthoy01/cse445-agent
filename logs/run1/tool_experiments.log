@@ -1,0 +1,56 @@
+train_sklearn_model {"dataset_name": "wine", "model_type": "random_forest"}
+    {"model": "random_forest", "dataset": "wine", "test_accuracy": 1.0, "macro_f1": 1.0, "cv_mean_accuracy": 0.9775, "cv_std": 0.0238}
+train_pytorch_mlp {"dataset_name": "wine"}
+    {"model": "pytorch_mlp", "dataset": "wine", "hidden_dim": 32, "epochs": 50, "final_loss": 0.0053, "test_accuracy": 0.9722, "macro_f1": 0.971}
+tune_hyperparameters {"dataset_name": "wine", "model_type": "svc", "search": "grid"}
+    {"model": "svc", "dataset": "wine", "search": "grid", "candidates_tried": 32, "best_params": {"C": 10, "gamma": "scale", "kernel": "rbf"}, "default_cv_accuracy": 0.9862, "best_cv_accuracy": 0.9931, "test_accuracy": 0.9444, "macro_f1": 0.9407}
+tune_hyperparameters {"dataset_name": "wine", "model_type": "svc", "search": "random"}
+    {"model": "svc", "dataset": "wine", "search": "random", "candidates_tried": 12, "best_params": {"kernel": "rbf", "gamma": "scale", "C": 100}, "default_cv_accuracy": 0.9862, "best_cv_accuracy": 0.9931, "test_accuracy": 0.9444, "macro_f1": 0.9407}
+tune_hyperparameters {"dataset_name": "wine", "model_type": "decision_tree", "search": "grid"}
+    {"model": "decision_tree", "dataset": "wine", "search": "grid", "candidates_tried": 40, "best_params": {"criterion": "gini", "max_depth": 6, "min_samples_leaf": 2}, "default_cv_accuracy": 0.9022, "best_cv_accuracy": 0.9025, "test_accuracy": 1.0, "macro_f1": 1.0}
+tune_hyperparameters {"dataset_name": "wine", "model_type": "decision_tree", "search": "random"}
+    {"model": "decision_tree", "dataset": "wine", "search": "random", "candidates_tried": 12, "best_params": {"min_samples_leaf": 1, "max_depth": null, "criterion": "gini"}, "default_cv_accuracy": 0.9022, "best_cv_accuracy": 0.9022, "test_accuracy": 0.9444, "macro_f1": 0.9457}
+reduce_features {"dataset_name": "wine", "method": "pca", "n_components": 2}
+    {"dataset": "wine", "method": "pca", "features_before": 13, "features_after": 2, "cv_accuracy_all_features": 0.9833, "cv_accuracy_reduced": 0.9552, "cv_std_reduced": 0.0246, "explained_variance": 0.5541}
+reduce_features {"dataset_name": "wine", "method": "pca", "n_components": 5}
+    {"dataset": "wine", "method": "pca", "features_before": 13, "features_after": 5, "cv_accuracy_all_features": 0.9833, "cv_accuracy_reduced": 0.9778, "cv_std_reduced": 0.0232, "explained_variance": 0.8016}
+reduce_features {"dataset_name": "wine", "method": "pca", "n_components": 10}
+    {"dataset": "wine", "method": "pca", "features_before": 13, "features_after": 10, "cv_accuracy_all_features": 0.9833, "cv_accuracy_reduced": 0.9833, "cv_std_reduced": 0.0152, "explained_variance": 0.9617}
+reduce_features {"dataset_name": "wine", "method": "sfs", "n_components": 5}
+    {"dataset": "wine", "method": "sfs", "features_before": 13, "features_after": 5, "cv_accuracy_all_features": 0.9833, "cv_accuracy_reduced": 0.9663, "cv_std_reduced": 0.0123, "selected_features": ["alcohol", "ash", "alcalinity_of_ash", "flavanoids", "proline"]}
+train_deep_classifier {"dataset_name": "wine", "use_batchnorm": false, "dropout": 0.0}
+    {"model": "deep_classifier", "dataset": "wine", "hidden_dims": [64, 32], "dropout": 0.0, "batchnorm": false, "scheduler": "cosine", "best_epoch": 3, "best_val_loss": 0.0601, "train_accuracy": 0.9906, "val_accuracy": 0.9722, "test_accuracy": 0.9722, "macro_f1": 0.971}
+train_deep_classifier {"dataset_name": "wine", "use_batchnorm": true, "dropout": 0.0}
+    {"model": "deep_classifier", "dataset": "wine", "hidden_dims": [64, 32], "dropout": 0.0, "batchnorm": true, "scheduler": "cosine", "best_epoch": 28, "best_val_loss": 0.0173, "train_accuracy": 1.0, "val_accuracy": 1.0, "test_accuracy": 1.0, "macro_f1": 1.0}
+train_deep_classifier {"dataset_name": "wine", "use_batchnorm": false, "dropout": 0.3}
+    {"model": "deep_classifier", "dataset": "wine", "hidden_dims": [64, 32], "dropout": 0.3, "batchnorm": false, "scheduler": "cosine", "best_epoch": 19, "best_val_loss": 0.002, "train_accuracy": 1.0, "val_accuracy": 1.0, "test_accuracy": 0.9722, "macro_f1": 0.971}
+train_deep_classifier {"dataset_name": "wine", "use_batchnorm": true, "dropout": 0.3}
+    {"model": "deep_classifier", "dataset": "wine", "hidden_dims": [64, 32], "dropout": 0.3, "batchnorm": true, "scheduler": "cosine", "best_epoch": 32, "best_val_loss": 0.002, "train_accuracy": 1.0, "val_accuracy": 1.0, "test_accuracy": 0.9722, "macro_f1": 0.971}
+train_sklearn_model {"dataset_name": "breast_cancer", "model_type": "random_forest"}
+    {"model": "random_forest", "dataset": "breast_cancer", "test_accuracy": 0.9561, "macro_f1": 0.9526, "malignant_recall": 0.9286, "cv_mean_accuracy": 0.9543, "cv_std": 0.0168}
+train_pytorch_mlp {"dataset_name": "breast_cancer"}
+    {"model": "pytorch_mlp", "dataset": "breast_cancer", "hidden_dim": 32, "epochs": 50, "final_loss": 0.0309, "test_accuracy": 0.9474, "macro_f1": 0.944, "malignant_recall": 0.9524}
+tune_hyperparameters {"dataset_name": "breast_cancer", "model_type": "svc", "search": "grid"}
+    {"model": "svc", "dataset": "breast_cancer", "search": "grid", "candidates_tried": 32, "best_params": {"C": 0.1, "gamma": "scale", "kernel": "linear"}, "default_cv_accuracy": 0.9692, "best_cv_accuracy": 0.9758, "test_accuracy": 0.9825, "macro_f1": 0.9812, "malignant_recall": 0.9762}
+tune_hyperparameters {"dataset_name": "breast_cancer", "model_type": "svc", "search": "random"}
+    {"model": "svc", "dataset": "breast_cancer", "search": "random", "candidates_tried": 12, "best_params": {"kernel": "rbf", "gamma": 0.01, "C": 1}, "default_cv_accuracy": 0.9692, "best_cv_accuracy": 0.9714, "test_accuracy": 0.9825, "macro_f1": 0.9812, "malignant_recall": 0.9762}
+tune_hyperparameters {"dataset_name": "breast_cancer", "model_type": "decision_tree", "search": "grid"}
+    {"model": "decision_tree", "dataset": "breast_cancer", "search": "grid", "candidates_tried": 40, "best_params": {"criterion": "entropy", "max_depth": 4, "min_samples_leaf": 5}, "default_cv_accuracy": 0.9165, "best_cv_accuracy": 0.9363, "test_accuracy": 0.8772, "macro_f1": 0.8724, "malignant_recall": 0.9286}
+tune_hyperparameters {"dataset_name": "breast_cancer", "model_type": "decision_tree", "search": "random"}
+    {"model": "decision_tree", "dataset": "breast_cancer", "search": "random", "candidates_tried": 12, "best_params": {"min_samples_leaf": 5, "max_depth": 3, "criterion": "entropy"}, "default_cv_accuracy": 0.9165, "best_cv_accuracy": 0.9319, "test_accuracy": 0.9474, "macro_f1": 0.9429, "malignant_recall": 0.9048}
+reduce_features {"dataset_name": "breast_cancer", "method": "pca", "n_components": 2}
+    {"dataset": "breast_cancer", "method": "pca", "features_before": 30, "features_after": 2, "cv_accuracy_all_features": 0.9737, "cv_accuracy_reduced": 0.9473, "cv_std_reduced": 0.027, "explained_variance": 0.6324}
+reduce_features {"dataset_name": "breast_cancer", "method": "pca", "n_components": 5}
+    {"dataset": "breast_cancer", "method": "pca", "features_before": 30, "features_after": 5, "cv_accuracy_all_features": 0.9737, "cv_accuracy_reduced": 0.9631, "cv_std_reduced": 0.0168, "explained_variance": 0.8473}
+reduce_features {"dataset_name": "breast_cancer", "method": "pca", "n_components": 10}
+    {"dataset": "breast_cancer", "method": "pca", "features_before": 30, "features_after": 10, "cv_accuracy_all_features": 0.9737, "cv_accuracy_reduced": 0.9772, "cv_std_reduced": 0.0078, "explained_variance": 0.9516}
+reduce_features {"dataset_name": "breast_cancer", "method": "sfs", "n_components": 5}
+    {"dataset": "breast_cancer", "method": "sfs", "features_before": 30, "features_after": 5, "cv_accuracy_all_features": 0.9737, "cv_accuracy_reduced": 0.9719, "cv_std_reduced": 0.02, "selected_features": ["mean radius", "mean fractal dimension", "worst texture", "worst perimeter", "worst smoothness"]}
+train_deep_classifier {"dataset_name": "breast_cancer", "use_batchnorm": false, "dropout": 0.0}
+    {"model": "deep_classifier", "dataset": "breast_cancer", "hidden_dims": [64, 32], "dropout": 0.0, "batchnorm": false, "scheduler": "cosine", "best_epoch": 13, "best_val_loss": 0.0404, "train_accuracy": 1.0, "val_accuracy": 0.9912, "test_accuracy": 0.9474, "macro_f1": 0.9445, "malignant_recall": 0.9762}
+train_deep_classifier {"dataset_name": "breast_cancer", "use_batchnorm": true, "dropout": 0.0}
+    {"model": "deep_classifier", "dataset": "breast_cancer", "hidden_dims": [64, 32], "dropout": 0.0, "batchnorm": true, "scheduler": "cosine", "best_epoch": 17, "best_val_loss": 0.044, "train_accuracy": 0.9941, "val_accuracy": 0.9825, "test_accuracy": 0.9561, "macro_f1": 0.9535, "malignant_recall": 0.9762}
+train_deep_classifier {"dataset_name": "breast_cancer", "use_batchnorm": false, "dropout": 0.3}
+    {"model": "deep_classifier", "dataset": "breast_cancer", "hidden_dims": [64, 32], "dropout": 0.3, "batchnorm": false, "scheduler": "cosine", "best_epoch": 11, "best_val_loss": 0.0484, "train_accuracy": 0.9941, "val_accuracy": 0.9912, "test_accuracy": 0.9737, "macro_f1": 0.9719, "malignant_recall": 0.9762}
+train_deep_classifier {"dataset_name": "breast_cancer", "use_batchnorm": true, "dropout": 0.3}
+    {"model": "deep_classifier", "dataset": "breast_cancer", "hidden_dims": [64, 32], "dropout": 0.3, "batchnorm": true, "scheduler": "cosine", "best_epoch": 9, "best_val_loss": 0.0434, "train_accuracy": 0.9912, "val_accuracy": 0.9912, "test_accuracy": 0.9561, "macro_f1": 0.9535, "malignant_recall": 0.9762}

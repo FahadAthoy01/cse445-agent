@@ -1,0 +1,33 @@
+Episodes: 500 | total reward: 500.0
+Episodes   1-100: average steps = 5.00
+Episodes 101-200: average steps = 3.05
+Episodes 201-300: average steps = 2.56
+Episodes 301-400: average steps = 2.27
+Episodes 401-500: average steps = 2.15
+
+Learned Q-table after 500 episodes
+State          UP     DOWN     LEFT    RIGHT   Best
+(0,0)      0.8946   0.8082   0.8093   0.9000   RIGHT
+(0,1)      0.7480   0.5820   0.7413   0.9990   RIGHT
+(1,0)      1.0000   0.8928   0.8031   0.8974   UP
+(1,1)      0.0000   0.0000   0.0000   0.0000   terminal
+
+Number of times each pair was tried
+(0,0)          90       79       91      484
+(0,1)          30       24       33       66
+(1,0)         434       59       50       63
+
+Theoretical Q* (Bellman optimality)
+State          UP     DOWN     LEFT    RIGHT   Best
+(0,0)      0.9000   0.8100   0.8100   0.9000   UP / RIGHT
+(0,1)      0.9000   0.8100   0.9000   1.0000   RIGHT
+(1,0)      1.0000   0.9000   0.8100   0.9000   UP
+(1,1)      0.0000   0.0000   0.0000   0.0000   terminal
+
+Extra check: 20000 episodes, full exploration
+State          UP     DOWN     LEFT    RIGHT   Best
+(0,0)      0.9000   0.8100   0.8100   0.9000   UP / RIGHT
+(0,1)      0.9000   0.8100   0.9000   1.0000   RIGHT
+(1,0)      1.0000   0.9000   0.8100   0.9000   UP
+(1,1)      0.0000   0.0000   0.0000   0.0000   terminal
+Largest error against Q*: 500 episodes = 0.2280, 20000 episodes = 0.000000

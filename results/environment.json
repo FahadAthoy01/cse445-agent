@@ -1,0 +1,19 @@
+{
+  "os": "macOS 27.3",
+  "kernel": "27.3.0",
+  "is_wsl2": false,
+  "cpu": "Apple M5",
+  "cpu_threads": 10,
+  "ram_gb": 16.0,
+  "python": "3.10.22",
+  "pytorch": "2.13.0",
+  "scikit_learn": "1.7.2",
+  "cuda_available": false,
+  "gpu": "Apple GPU (Metal)",
+  "ollama": "0.40.26",
+  "model": "llama3.2:3b",
+  "parameters": "3.2B",
+  "quantization": "Q4_K_M",
+  "test_reply": "READY",
+  "model_on_gpu_percent": 100
+}

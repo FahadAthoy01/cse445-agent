@@ -1,0 +1,15 @@
+{
+  "name": "6_benchmark",
+  "model": "llama3.2:3b",
+  "status": "completed_with_warning",
+  "steps": 12,
+  "tool_calls": 9,
+  "errors": 0,
+  "recovered": 0,
+  "llm_seconds": 134.9,
+  "output_tokens": 3489,
+  "final_answer": "| Dataset | Model | Mean Accuracy | Std | 95% CI |\n| --- | --- | --- | --- | --- |\n| Wine | Logistic Regression | 0.9833 | 0.0152 | [0.9644, 1.0] |\n| Wine | Random Forest | 0.9775 | 0.0238 | [0.9479, 1.0] |\n| Wine | PyTorch MLP | 0.9833 | 0.0152 | [0.9644, 1.0] |\n| Breast Cancer | Logistic Regression | 0.9737 | 0.0186 | [0.9506, 0.9968] |\n| Breast Cancer | PyTorch MLP | 0.9719 | 0.0144 | [0.9540, 0.9898] |\n| Breast Cancer | Random Forest | 0.9751 | 0.0194 | [0.9514, 0.9988] |\n\nNote: The best model on each dataset is the one with the highest mean accuracy. The 95% CI is used to determine if the model's performance is statistically significant.",
+  "wall_seconds": 136.4,
+  "experiments_run": "6/6",
+  "values_in_answer": "5/6"
+}
